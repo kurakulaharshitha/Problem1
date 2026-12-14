@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/kurakulaharshitha/Problem1/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/kurakulaharshitha/Problem1/tree/master/0053-maximum-subarray) |
+| [0073-set-matrix-zeroes](https://github.com/kurakulaharshitha/Problem1/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/kurakulaharshitha/Problem1/tree/master/0079-word-search) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kurakulaharshitha/Problem1/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/kurakulaharshitha/Problem1/tree/master/0118-pascals-triangle) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/kurakulaharshitha/Problem1/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/kurakulaharshitha/Problem1/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/kurakulaharshitha/Problem1/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/kurakulaharshitha/Problem1/tree/master/0141-linked-list-cycle) |
@@ -394,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/kurakulaharshitha/Problem1/tree/master/0048-rotate-image) |
+| [0073-set-matrix-zeroes](https://github.com/kurakulaharshitha/Problem1/tree/master/0073-set-matrix-zeroes) |
 | [0079-word-search](https://github.com/kurakulaharshitha/Problem1/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/kurakulaharshitha/Problem1/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/kurakulaharshitha/Problem1/tree/master/0200-number-of-islands) |
