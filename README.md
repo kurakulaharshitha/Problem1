@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/kurakulaharshitha/Problem1/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/kurakulaharshitha/Problem1/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/kurakulaharshitha/Problem1/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/kurakulaharshitha/Problem1/tree/master/0073-set-matrix-zeroes) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/kurakulaharshitha/Problem1/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0042-trapping-rain-water](https://github.com/kurakulaharshitha/Problem1/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/kurakulaharshitha/Problem1/tree/master/0061-rotate-list) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/kurakulaharshitha/Problem1/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0125-valid-palindrome](https://github.com/kurakulaharshitha/Problem1/tree/master/0125-valid-palindrome) |
@@ -275,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/kurakulaharshitha/Problem1/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/kurakulaharshitha/Problem1/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/kurakulaharshitha/Problem1/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/kurakulaharshitha/Problem1/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/kurakulaharshitha/Problem1/tree/master/0144-binary-tree-preorder-traversal) |
@@ -375,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/kurakulaharshitha/Problem1/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/kurakulaharshitha/Problem1/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/kurakulaharshitha/Problem1/tree/master/0118-pascals-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/kurakulaharshitha/Problem1/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
@@ -504,4 +508,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/kurakulaharshitha/Problem1/tree/master/0300-longest-increasing-subsequence) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/kurakulaharshitha/Problem1/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
