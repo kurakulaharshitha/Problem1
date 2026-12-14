@@ -1,11 +1,12 @@
 class Solution:
     def smallerNumbersThanCurrent(self, nums: list[int]) -> list[int]:
-        ans=[]
+        res=[]
+        #count=0
         for i in range(len(nums)):
             count=0
             for j in range(len(nums)):
-                if(nums[j]<nums[i]):
-                    count+=1
-        
-            ans.append(count)
-        return ans
+                if i!=j:
+                    if nums[j]<nums[i]:
+                        count=count+1
+            res.append(count)
+        return res
