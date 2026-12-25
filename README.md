@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/kurakulaharshitha/Problem1/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0463-island-perimeter](https://github.com/kurakulaharshitha/Problem1/tree/master/0463-island-perimeter) |
 | [0485-max-consecutive-ones](https://github.com/kurakulaharshitha/Problem1/tree/master/0485-max-consecutive-ones) |
+| [0495-teemo-attacking](https://github.com/kurakulaharshitha/Problem1/tree/master/0495-teemo-attacking) |
 | [0500-keyboard-row](https://github.com/kurakulaharshitha/Problem1/tree/master/0500-keyboard-row) |
 | [0645-set-mismatch](https://github.com/kurakulaharshitha/Problem1/tree/master/0645-set-mismatch) |
 | [0695-max-area-of-island](https://github.com/kurakulaharshitha/Problem1/tree/master/0695-max-area-of-island) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/kurakulaharshitha/Problem1/tree/master/0412-fizz-buzz) |
+| [0495-teemo-attacking](https://github.com/kurakulaharshitha/Problem1/tree/master/0495-teemo-attacking) |
 | [1094-car-pooling](https://github.com/kurakulaharshitha/Problem1/tree/master/1094-car-pooling) |
 | [1920-build-array-from-permutation](https://github.com/kurakulaharshitha/Problem1/tree/master/1920-build-array-from-permutation) |
 ## Tree
