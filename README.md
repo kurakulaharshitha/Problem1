@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3070-count-submatrices-with-top-left-element-and-sum-less-than-k](https://github.com/kurakulaharshitha/Problem1/tree/master/3070-count-submatrices-with-top-left-element-and-sum-less-than-k) |
 | [3525-find-x-value-of-array-ii](https://github.com/kurakulaharshitha/Problem1/tree/master/3525-find-x-value-of-array-ii) |
 | [3665-twisted-mirror-path-count](https://github.com/kurakulaharshitha/Problem1/tree/master/3665-twisted-mirror-path-count) |
+| [3842-toggle-light-bulbs](https://github.com/kurakulaharshitha/Problem1/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/kurakulaharshitha/Problem1/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/kurakulaharshitha/Problem1/tree/master/3903-smallest-stable-index-i) |
 ## Hash Table
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/kurakulaharshitha/Problem1/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1742-maximum-number-of-balls-in-a-box](https://github.com/kurakulaharshitha/Problem1/tree/master/1742-maximum-number-of-balls-in-a-box) |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/kurakulaharshitha/Problem1/tree/master/1893-check-if-all-the-integers-in-a-range-are-covered) |
+| [3842-toggle-light-bulbs](https://github.com/kurakulaharshitha/Problem1/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0495-teemo-attacking](https://github.com/kurakulaharshitha/Problem1/tree/master/0495-teemo-attacking) |
 | [1094-car-pooling](https://github.com/kurakulaharshitha/Problem1/tree/master/1094-car-pooling) |
 | [1920-build-array-from-permutation](https://github.com/kurakulaharshitha/Problem1/tree/master/1920-build-array-from-permutation) |
+| [3842-toggle-light-bulbs](https://github.com/kurakulaharshitha/Problem1/tree/master/3842-toggle-light-bulbs) |
 ## Tree
 |  |
 | ------- |
@@ -448,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/kurakulaharshitha/Problem1/tree/master/0922-sort-array-by-parity-ii) |
 | [1094-car-pooling](https://github.com/kurakulaharshitha/Problem1/tree/master/1094-car-pooling) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/kurakulaharshitha/Problem1/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3842-toggle-light-bulbs](https://github.com/kurakulaharshitha/Problem1/tree/master/3842-toggle-light-bulbs) |
 ## Counting Sort
 |  |
 | ------- |
