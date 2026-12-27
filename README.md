@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1436-destination-city](https://github.com/kurakulaharshitha/Problem1/tree/master/1436-destination-city) |
 | [1544-make-the-string-great](https://github.com/kurakulaharshitha/Problem1/tree/master/1544-make-the-string-great) |
 | [2409-count-days-spent-together](https://github.com/kurakulaharshitha/Problem1/tree/master/2409-count-days-spent-together) |
+| [3894-traffic-signal-color](https://github.com/kurakulaharshitha/Problem1/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3525-find-x-value-of-array-ii](https://github.com/kurakulaharshitha/Problem1/tree/master/3525-find-x-value-of-array-ii) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/kurakulaharshitha/Problem1/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3875-construct-uniform-parity-array-i](https://github.com/kurakulaharshitha/Problem1/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/kurakulaharshitha/Problem1/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -142,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1094-car-pooling](https://github.com/kurakulaharshitha/Problem1/tree/master/1094-car-pooling) |
 | [1920-build-array-from-permutation](https://github.com/kurakulaharshitha/Problem1/tree/master/1920-build-array-from-permutation) |
 | [3842-toggle-light-bulbs](https://github.com/kurakulaharshitha/Problem1/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/kurakulaharshitha/Problem1/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
