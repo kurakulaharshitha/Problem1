@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/kurakulaharshitha/Problem1/tree/master/0485-max-consecutive-ones) |
 | [0495-teemo-attacking](https://github.com/kurakulaharshitha/Problem1/tree/master/0495-teemo-attacking) |
 | [0500-keyboard-row](https://github.com/kurakulaharshitha/Problem1/tree/master/0500-keyboard-row) |
+| [0561-array-partition](https://github.com/kurakulaharshitha/Problem1/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/kurakulaharshitha/Problem1/tree/master/0605-can-place-flowers) |
 | [0645-set-mismatch](https://github.com/kurakulaharshitha/Problem1/tree/master/0645-set-mismatch) |
 | [0695-max-area-of-island](https://github.com/kurakulaharshitha/Problem1/tree/master/0695-max-area-of-island) |
@@ -451,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0217-contains-duplicate](https://github.com/kurakulaharshitha/Problem1/tree/master/0217-contains-duplicate) |
 | [0274-h-index](https://github.com/kurakulaharshitha/Problem1/tree/master/0274-h-index) |
+| [0561-array-partition](https://github.com/kurakulaharshitha/Problem1/tree/master/0561-array-partition) |
 | [0645-set-mismatch](https://github.com/kurakulaharshitha/Problem1/tree/master/0645-set-mismatch) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/kurakulaharshitha/Problem1/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0922-sort-array-by-parity-ii](https://github.com/kurakulaharshitha/Problem1/tree/master/0922-sort-array-by-parity-ii) |
@@ -461,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0274-h-index](https://github.com/kurakulaharshitha/Problem1/tree/master/0274-h-index) |
+| [0561-array-partition](https://github.com/kurakulaharshitha/Problem1/tree/master/0561-array-partition) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/kurakulaharshitha/Problem1/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Enumeration
 |  |
@@ -505,6 +508,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/kurakulaharshitha/Problem1/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/kurakulaharshitha/Problem1/tree/master/0134-gas-station) |
+| [0561-array-partition](https://github.com/kurakulaharshitha/Problem1/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/kurakulaharshitha/Problem1/tree/master/0605-can-place-flowers) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/kurakulaharshitha/Problem1/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/kurakulaharshitha/Problem1/tree/master/3723-maximize-sum-of-squares-of-digits) |
