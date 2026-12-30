@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/kurakulaharshitha/Problem1/tree/master/0016-3sum-closest) |
 | [0042-trapping-rain-water](https://github.com/kurakulaharshitha/Problem1/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/kurakulaharshitha/Problem1/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/kurakulaharshitha/Problem1/tree/master/0053-maximum-subarray) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/kurakulaharshitha/Problem1/tree/master/0016-3sum-closest) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/kurakulaharshitha/Problem1/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0042-trapping-rain-water](https://github.com/kurakulaharshitha/Problem1/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/kurakulaharshitha/Problem1/tree/master/0061-rotate-list) |
@@ -455,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/kurakulaharshitha/Problem1/tree/master/0016-3sum-closest) |
 | [0217-contains-duplicate](https://github.com/kurakulaharshitha/Problem1/tree/master/0217-contains-duplicate) |
 | [0274-h-index](https://github.com/kurakulaharshitha/Problem1/tree/master/0274-h-index) |
 | [0561-array-partition](https://github.com/kurakulaharshitha/Problem1/tree/master/0561-array-partition) |
